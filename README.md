@@ -10,6 +10,7 @@
 
 ## 🎥 Demo Video
 A short MP4 demo is included in this repo under `demo/selfdeliver-demo.mp4` showing the concept flow (opening the site → ordering → tracking → delivery-to-self).
+Video Link - https://drive.google.com/drive/folders/1QBnXtLESoksFdbEebm2vLXsq-LmTBhny
 
 ## 🚀 Features
 - **Order → Recipe**: Type any supported dish and instantly get ingredients, steps, and tips.
