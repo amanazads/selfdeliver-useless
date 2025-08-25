@@ -1,0 +1,29 @@
+{
+  "name": "selfdeliver-useless",
+  "version": "1.0.0",
+  "description": "Useless\u2122: A food delivery platform that makes YOU cook and deliver to yourself \ud83d\ude02",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "useless",
+    "parody",
+    "food",
+    "delivery",
+    "recipe",
+    "comedy"
+  ],
+  "author": "Aman Azad & GPT-5 Thinking",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ejs": "^3.1.10",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

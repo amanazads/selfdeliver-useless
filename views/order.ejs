@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order • <%= dish %></title>
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/track.js"></script>
+</head>
+<body>
+  <header>
+    <h1><%= dish %></h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/track?dish=<%= encodeURIComponent(dish) %>">Track Delivery</a>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <p><strong>ETA:</strong> <%= eta %> mins (aka cooking time). <em>Delivery partner:</em> You.</p>
+      <h2>Ingredients</h2>
+      <ul>
+        <% details.ingredients.forEach(i => { %>
+          <li><%= i %></li>
+        <% }) %>
+      </ul>
+      <h2>Steps</h2>
+      <ol>
+        <% details.steps.forEach(s => { %>
+          <li><%= s %></li>
+        <% }) %>
+      </ol>
+      <h2>Chef Tips</h2>
+      <ul>
+        <% details.tips.forEach(t => { %>
+          <li><%= t %></li>
+        <% }) %>
+      </ul>
+    </section>
+    <section class="card">
+      <h3>Motivation</h3>
+      <p id="motivation">You got this. Probably.</p>
+      <button onclick="encourage()">I need encouragement</button>
+    </section>
+  </main>
+</body>
+</html>

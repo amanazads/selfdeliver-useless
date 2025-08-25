@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SelfDeliver Useless™</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>SelfDeliver <span class="tm">Useless™</span></h1>
+    <p class="tag">Order food → get recipe → cook it → deliver to… yourself.</p>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/menu">Menu</a>
+      <a href="https://example.com" onclick="alert('We do not exist on the app store. Yet.'); return false;">Get App</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Place an order (we promise to do nothing)</h2>
+      <form action="/order" method="POST">
+        <label>Dish name</label>
+        <input name="dish" placeholder="e.g., butter chicken, maggi masala" required>
+        <div class="row">
+          <label>Spice level</label>
+          <select name="spice">
+            <option>mild</option>
+            <option selected>medium</option>
+            <option>spicy</option>
+          </select>
+          <label>Effort</label>
+          <select name="effort">
+            <option>lazy</option>
+            <option selected>normal</option>
+            <option>tryhard</option>
+          </select>
+        </div>
+        <button type="submit">Order (aka Reveal Recipe)</button>
+      </form>
+    </section>
+
+    <section class="grid">
+      <% featured.forEach(d => { %>
+        <div class="tile">
+          <h3><%= d %></h3>
+          <form action="/order" method="POST">
+            <input type="hidden" name="dish" value="<%= d %>">
+            <button>Cook This Yourself</button>
+          </form>
+        </div>
+      <% }) %>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 SelfDeliver Useless™. Surge fees apply when you're hungry.</p>
+  </footer>
+</body>
+</html>

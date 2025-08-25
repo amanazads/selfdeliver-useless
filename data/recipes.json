@@ -1,0 +1,115 @@
+{
+  "maggi masala": {
+    "time": 7,
+    "ingredients": [
+      "1 pack instant noodles",
+      "1.5 cups water",
+      "Masala sachet (included)",
+      "Optional: veggies, butter, cheese, guilty conscience"
+    ],
+    "steps": [
+      "Boil water. Stare dramatically at the bubbles.",
+      "Add noodles. Pretend you're on MasterChef.",
+      "Add masala. Stir like you mean it.",
+      "Optional: add veggies/butter/cheese. Chef's kiss.",
+      "Taste, nod wisely, burn tongue, repeat."
+    ],
+    "tips": [
+      "For 'gourmet' version, plate it in a circle. Instagram first. Eat later.",
+      "Spicy hack: red chilli flakes + existential dread."
+    ]
+  },
+  "butter chicken": {
+    "time": 45,
+    "ingredients": [
+      "500g chicken",
+      "2 onions, 2 tomatoes, ginger-garlic paste",
+      "Butter, cream, spices (garam masala, chilli, turmeric, cumin)",
+      "Salt & sugar (to cause family debates)"
+    ],
+    "steps": [
+      "Marinate chicken with spices. Whisper affirmations to it.",
+      "Saut\u00e9 onions till golden, add ginger-garlic. Add tomatoes and cook.",
+      "Blend for smoothness because you're a smooth operator.",
+      "Cook chicken in butter. Add sauce + cream. Simmer.",
+      "Garnish with coriander and questionable life choices."
+    ],
+    "tips": [
+      "Butter is a mood, measure with your heart.",
+      "If it's too spicy, add cream. If it's bland, add drama."
+    ]
+  },
+  "paneer tikka": {
+    "time": 30,
+    "ingredients": [
+      "250g paneer cubes",
+      "Hung curd, ginger-garlic paste",
+      "Spices: chilli, turmeric, cumin, coriander, garam masala",
+      "Veggies: capsicum, onion, tomato",
+      "Oil, salt, lemon juice"
+    ],
+    "steps": [
+      "Marinate paneer + veggies with hung curd and spices.",
+      "Skewer them like you're fencing with vegetables.",
+      "Grill/pan-fry/air-fry until charred and smug.",
+      "Squeeze lemon, sprinkle chaat masala, post a reel."
+    ],
+    "tips": [
+      "If no skewers, use toothpicks and optimism.",
+      "Smoke with a coal for the 'restaurant flex'."
+    ]
+  },
+  "dal tadka": {
+    "time": 25,
+    "ingredients": [
+      "1 cup toor dal",
+      "Onion, tomato, green chilli",
+      "Cumin, mustard, turmeric, garlic",
+      "Ghee or oil, coriander"
+    ],
+    "steps": [
+      "Pressure cook dal with turmeric and salt until soft.",
+      "Make tadka: heat ghee, add cumin/mustard, garlic, onions, tomatoes.",
+      "Combine tadka + dal. Simmer until your soul is calm.",
+      "Garnish and serve with rice or identity."
+    ],
+    "tips": [
+      "Smoky hack: burn a small piece of coal, drop in dal with ghee (dhungar).",
+      "Consistency: water to thin, simmer to thicken. Science!"
+    ]
+  },
+  "cold coffee": {
+    "time": 5,
+    "ingredients": [
+      "1 cup milk (chilled)",
+      "1 tbsp instant coffee",
+      "1-2 tbsp sugar",
+      "Ice cubes, optional ice cream"
+    ],
+    "steps": [
+      "Blend everything until frothy like your ambition.",
+      "Pour in a tall glass. Add ice cream if society can't stop you."
+    ],
+    "tips": [
+      "Add a pinch of salt to make flavors pop. Yes, really.",
+      "Cocoa powder = caf\u00e9-core."
+    ]
+  },
+  "green salad": {
+    "time": 6,
+    "ingredients": [
+      "Cucumber, lettuce, tomato, onion, capsicum",
+      "Olive oil, lemon juice, salt, pepper",
+      "Optional: feta, olives, seeds"
+    ],
+    "steps": [
+      "Chop everything with existential precision.",
+      "Dress with oil, lemon, salt, pepper. Toss with flair.",
+      "Admire health. Order pizza anyway."
+    ],
+    "tips": [
+      "Add toasted seeds for crunch.",
+      "Color = nutrients (and likes)."
+    ]
+  }
+}
